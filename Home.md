@@ -4,6 +4,6 @@
 ## Conception
 * [Initial conception](https://github.com/LoanR/clavardage/wiki/Clavardage---initial-conception)
 
-## Documentation
+## Development
 
 ## Instructions
