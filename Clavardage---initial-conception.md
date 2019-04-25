@@ -1,6 +1,6 @@
 # Chatting app
 > **Feature**: App base  
-> **Epic**:  
+> **Epic**: [Basic start functionnalities](https://github.com/LoanR/clavardage/issues/1)
 > **Designer**: [LoanR](https://github.com/LoanR)  
 > **Developer**: [LoanR](https://github.com/LoanR)
 
